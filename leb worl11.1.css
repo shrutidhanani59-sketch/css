@@ -1,0 +1,25 @@
+.introduction{
+    height:180px ;
+    width: 700px;
+    background-color: lightgrey;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin-left: 120px;
+}
+h3::first-letter{
+    color: red;
+    font-size: 30px;
+}
+p{
+    font-size: 10px;
+    padding-left: 10px;
+}
+.p2{
+    background-color: lightgoldenrodyellow;
+    padding-left: 5px;
+}
+.p3 p{
+    background-color: rgb(176, 245, 176);
+     margin-top: 30px;
+     margin-left: 10px;
+}

@@ -1,0 +1,29 @@
+.nave{
+    height: 30px;
+    background-color: black;
+}
+img{
+    height: 13px;
+    width: 13px;
+}
+ul {
+     display: flex;
+     color: white;
+     justify-content: center;
+     gap: 15px;
+     padding-top: 5px;
+     font-size: 13px;
+}
+i{
+    font-size: 13px;
+}
+ul li{
+    list-style: none;
+   
+}
+@media(max-width:500px){
+    .nave ul{
+      flex-direction: column;
+      color: gray;
+    }
+}

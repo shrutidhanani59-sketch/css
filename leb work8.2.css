@@ -1,0 +1,22 @@
+.box{
+    height: 600px;
+    width: 780px;
+    background-color: whitesmoke;
+    border: 4px solid black;
+    align-items: center;
+    position: relative;
+    top: 60px;
+}
+h3{
+    font-style: italic;
+}
+b{
+   font-size: 20px;
+   text-decoration: underline;
+}
+i{
+    font-size: 20px;
+}
+p{
+    line-height: 5px;
+}

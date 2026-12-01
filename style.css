@@ -1,0 +1,23 @@
+h1{
+    color: red;
+    text-align: center;
+}
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: rgb(0, 89, 93);
+    background-color: blanchedalmond;
+    line-height: 50px;
+    letter-spacing: 5px;
+    word-spacing: 10px;
+    text-decoration:line-through;
+    text-transform: uppercase;
+
+}
+P::selection{
+    color: pink;
+    background-color: aqua;
+
+}

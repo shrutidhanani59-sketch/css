@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.border{
+    height: 500px;
+    width: 450px;
+    background-color: rgb(232, 229, 229);
+    border: 2px solid black;
+}
+.nave{
+    height: 50px;
+    width: 448px;
+    background-color: black;
+}
+p{
+    color: white;
+    padding: 15px;
+}
+.left{
+    height: 435px;
+    width: 100px;
+    background-color: white;
+    margin-top: 5px;
+    position: relative;
+    left: -170px;
+}
+h3{
+    position: relative;
+    left: -20px;
+    top: 10px;
+}
+ul{
+    position: relative;
+    top: 20px;
+    left: -10px;
+    font-size: 15px;
+}
+ul li{
+     list-style-type: none;
+}
+.p1{
+    color: blue;
+}
+.right{
+    height: 435px;
+    width: 333px;
+    background-color: white;
+    position: relative;
+    top: -434px;
+    left: 50px;
+}
+.right p{
+    color: black;
+    position: relative;
+    left: -120px;
+    font-size: 15px;
+    position: relative;
+}
+/* .first p::first-letter{
+    color: red;
+    font-size: 15px;
+} */
+
+

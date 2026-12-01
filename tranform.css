@@ -1,0 +1,45 @@
+p{
+    text-align: center;
+}
+p::before{
+    content: "My Name ";
+}
+.box1{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    transition: all 2s ease-in-out 0s;
+}
+.box2{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 0, 204);
+    transition: all 10s ease-in-out 0s;
+}
+.box3{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(150, 143, 2);
+    transition: all 1s ease-in-out 0s;
+}
+.box4{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(241, 23, 3);
+    transition: all 1s ease-in-out 0s;
+}
+h2{
+    color: white;
+}
+.box1:hover{
+    transform: translate(  10px, -10px);
+}
+.box2:hover{
+    transform: rotate(36000000000000deg);
+}
+.box3:hover{
+    transform: scale(0);
+}
+.box4:hover{
+    transform: skew(30deg);
+}

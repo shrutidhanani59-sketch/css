@@ -1,0 +1,41 @@
+h2{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+.border{
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* width: 10px; */
+    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+   flex-wrap: wrap;
+   /* justify-content: flex-start;
+   justify-content: flex-end;
+   justify-content: center; */
+/* 
+   justify-content: space-around;
+   justify-content: space-between;
+   justify-content: space-evenly; */
+   
+    /* align-items: flex-start; */
+    align-items: flex-start;
+    justify-content: flex-end;
+
+    height: 200px;
+    
+}
+.box{
+    background-color: palevioletred;
+    padding: 20px;
+    border: 1px solid black;
+    width: 100px;
+}

@@ -1,0 +1,36 @@
+.div1, .div2{
+    height: 50px;
+    background-color: aquamarine;
+    margin-top: 20px;
+    display: block;
+}
+.div3, .div4{
+    height: 50px;
+    background-color: aquamarine;
+    margin-top: 20px;
+    display: inline;
+}
+.div5{
+     height: 50px;
+    background-color: aquamarine;
+    margin-top: 20px;
+    display: inline-block;
+   
+}
+
+/* p::first-letter{
+    color: red;
+    font-size: 30px;
+}
+p::first-line{
+    color: blueviolet;
+    color: 30px;
+} */
+.outer p{
+    color: blueviolet;
+}
+.outer p:first-child{
+    color: rgb(4, 192, 255);
+}
+
+
